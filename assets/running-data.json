@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:31:06.302502+00:00",
+  "updated_at": "2026-11-29T14:43:28.975219+00:00",
   "athlete": {
     "id": 135716013,
     "firstname": "Andres",
@@ -22,11 +22,11 @@
       "elevation_gain": 0.0
     },
     "recent_run_totals": {
-      "count": 12,
-      "distance": 85683.8,
-      "moving_time": 29989,
-      "elapsed_time": 30894,
-      "elevation_gain": 186.0,
+      "count": 13,
+      "distance": 89755.5,
+      "moving_time": 31176,
+      "elapsed_time": 32099,
+      "elevation_gain": 192.0,
       "achievement_count": 45
     },
     "all_run_totals": {
@@ -101,7 +101,7 @@
       "location_state": null,
       "location_country": null,
       "achievement_count": 0,
-      "kudos_count": 0,
+      "kudos_count": 2,
       "comment_count": 0,
       "athlete_count": 1,
       "photo_count": 0,
