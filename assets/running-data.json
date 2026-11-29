@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:04:58.242256+00:00",
+  "updated_at": "2026-11-29T04:31:06.302502+00:00",
   "athlete": {
     "id": 135716013,
     "firstname": "Andres",
@@ -30,11 +30,11 @@
       "achievement_count": 45
     },
     "all_run_totals": {
-      "count": 467,
-      "distance": 3058314.4999999995,
-      "moving_time": 1050687,
-      "elapsed_time": 1062173,
-      "elevation_gain": 6124.400000000001
+      "count": 468,
+      "distance": 3062386.1999999993,
+      "moving_time": 1051874,
+      "elapsed_time": 1063378,
+      "elevation_gain": 6130.400000000001
     },
     "recent_swim_totals": {
       "count": 0,
@@ -59,11 +59,11 @@
       "elevation_gain": 0
     },
     "ytd_run_totals": {
-      "count": 152,
-      "distance": 1050976,
-      "moving_time": 371288.0,
-      "elapsed_time": 378285.0,
-      "elevation_gain": 2235.3999999999996
+      "count": 153,
+      "distance": 1055047,
+      "moving_time": 372475.0,
+      "elapsed_time": 379490.0,
+      "elevation_gain": 2241.3999999999996
     },
     "ytd_swim_totals": {
       "count": 0,
@@ -74,6 +74,80 @@
     }
   },
   "recent_runs": [
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 135716013,
+        "id_str": "135716013",
+        "resource_state": 1
+      },
+      "name": "Afternoon Run",
+      "distance": 4071.7,
+      "moving_time": 1187,
+      "elapsed_time": 1205,
+      "total_elevation_gain": 6.0,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": null,
+      "device_name": "Apple Watch Series 10",
+      "tags": [],
+      "id": 21160196609,
+      "id_str": "21160196609",
+      "start_date": "2026-11-29T00:38:10Z",
+      "start_date_local": "2026-11-28T16:38:10Z",
+      "timezone": "(GMT-08:00) America/Los_Angeles",
+      "utc_offset": -28800.0,
+      "location_city": null,
+      "location_state": null,
+      "location_country": null,
+      "achievement_count": 0,
+      "kudos_count": 0,
+      "comment_count": 0,
+      "athlete_count": 1,
+      "photo_count": 0,
+      "map": {
+        "id": "a21160196609",
+        "summary_polyline": "iifiEzaoiUHaBBkAGo@Ke@[o@]c@eBsAgAeAmAkB[u@{@}CkAsD_AeCU}@_A_DUk@}@cBcAsAi@k@mFeEgBmA_DeCsAoAw@iAWUEQeAmAaAwAmA_By@kAmBcCkBmCiDsEmAuBu@wA`EjGfCfDr@hArE`GZd@z@jAjBxBfBlCz@v@LNn@d@rBbBdAx@d@Vp@j@lAv@lA|@l@n@`AnAhAnBVl@fDdK^rAp@zBV`AZt@v@rA^b@d@r@j@r@~AfAX`@Zl@Pr@Dt@Ad@GnAChA?JBB",
+        "resource_state": 2
+      },
+      "trainer": false,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": "g24214689",
+      "start_latlng": [
+        33.133174,
+        -117.064135
+      ],
+      "end_latlng": [
+        33.133158,
+        -117.064305
+      ],
+      "average_speed": 3.43,
+      "max_speed": 5.23,
+      "average_watts": 209.8,
+      "max_watts": 291,
+      "weighted_average_watts": 205,
+      "device_watts": true,
+      "kilojoules": 249.0,
+      "has_heartrate": true,
+      "average_heartrate": 169.8,
+      "max_heartrate": 188.0,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": true,
+      "elev_high": 215.2,
+      "elev_low": 206.6,
+      "upload_id": 22330607099,
+      "upload_id_str": "22330607099",
+      "external_id": "266981E7-9C7E-4F93-B8E8-659FC1DC74EA.fit",
+      "from_accepted_tag": false,
+      "pr_count": 0,
+      "total_photo_count": 0,
+      "has_kudoed": false,
+      "suffer_score": 51.0
+    },
     {
       "resource_state": 2,
       "athlete": {
@@ -694,73 +768,6 @@
       "total_photo_count": 0,
       "has_kudoed": false,
       "suffer_score": 11.0
-    },
-    {
-      "resource_state": 2,
-      "athlete": {
-        "id": 135716013,
-        "id_str": "135716013",
-        "resource_state": 1
-      },
-      "name": "Repeating Drop Set",
-      "distance": 7723.0,
-      "moving_time": 2749,
-      "elapsed_time": 2757,
-      "total_elevation_gain": 0,
-      "type": "Run",
-      "sport_type": "Run",
-      "workout_type": null,
-      "device_name": "Runna",
-      "tags": [],
-      "id": 20863801242,
-      "id_str": "20863801242",
-      "start_date": "2026-11-04T23:27:31Z",
-      "start_date_local": "2026-11-04T15:27:31Z",
-      "timezone": "(GMT-08:00) America/Los_Angeles",
-      "utc_offset": -28800.0,
-      "location_city": null,
-      "location_state": null,
-      "location_country": null,
-      "achievement_count": 0,
-      "kudos_count": 3,
-      "comment_count": 0,
-      "athlete_count": 1,
-      "photo_count": 0,
-      "map": {
-        "id": "a20863801242",
-        "summary_polyline": "",
-        "resource_state": 2
-      },
-      "trainer": true,
-      "commute": false,
-      "manual": false,
-      "private": false,
-      "visibility": "everyone",
-      "flagged": false,
-      "gear_id": "g24214689",
-      "start_latlng": [],
-      "end_latlng": [],
-      "average_speed": 2.809,
-      "max_speed": 4.8,
-      "average_cadence": 79.4,
-      "average_watts": 167.2,
-      "max_watts": 254,
-      "weighted_average_watts": 192,
-      "device_watts": true,
-      "kilojoules": 459.7,
-      "has_heartrate": true,
-      "average_heartrate": 157.8,
-      "max_heartrate": 198.0,
-      "heartrate_opt_out": false,
-      "display_hide_heartrate_option": true,
-      "upload_id": 22029370521,
-      "upload_id_str": "22029370521",
-      "external_id": "7bf4bc3f-6cf8-41a7-bef2-c622c6f51f08.fit",
-      "from_accepted_tag": false,
-      "pr_count": 0,
-      "total_photo_count": 1,
-      "has_kudoed": false,
-      "suffer_score": 74.0
     }
   ]
 }
