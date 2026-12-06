@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:51:20.973770+00:00",
+  "updated_at": "2026-12-06T23:43:24.042649+00:00",
   "athlete": {
     "id": 135716013,
     "firstname": "Andres",
@@ -101,7 +101,7 @@
       "location_state": null,
       "location_country": null,
       "achievement_count": 7,
-      "kudos_count": 1,
+      "kudos_count": 2,
       "comment_count": 0,
       "athlete_count": 2,
       "photo_count": 0,
