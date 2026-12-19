@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:24:47.151500+00:00",
+  "updated_at": "2026-12-19T03:00:28.324747+00:00",
   "athlete": {
     "id": 135716013,
     "firstname": "Andres",
@@ -22,18 +22,18 @@
       "elevation_gain": 0.0
     },
     "recent_run_totals": {
-      "count": 10,
-      "distance": 57757.4,
-      "moving_time": 20330,
-      "elapsed_time": 20449,
+      "count": 11,
+      "distance": 61911.4,
+      "moving_time": 22072,
+      "elapsed_time": 22191,
       "elevation_gain": 150.6,
       "achievement_count": 37
     },
     "all_run_totals": {
-      "count": 475,
-      "distance": 3102870.5999999996,
-      "moving_time": 1066086,
-      "elapsed_time": 1077670,
+      "count": 476,
+      "distance": 3107024.5999999996,
+      "moving_time": 1067828,
+      "elapsed_time": 1079412,
       "elevation_gain": 6163.000000000001
     },
     "recent_swim_totals": {
@@ -59,10 +59,10 @@
       "elevation_gain": 0
     },
     "ytd_run_totals": {
-      "count": 160,
-      "distance": 1095532,
-      "moving_time": 386687.0,
-      "elapsed_time": 393782.0,
+      "count": 161,
+      "distance": 1099686,
+      "moving_time": 388429.0,
+      "elapsed_time": 395524.0,
       "elevation_gain": 2274.0
     },
     "ytd_swim_totals": {
@@ -74,6 +74,68 @@
     }
   },
   "recent_runs": [
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 135716013,
+        "id_str": "135716013",
+        "resource_state": 1
+      },
+      "name": "Tuesday Evening Run",
+      "distance": 4154.0,
+      "moving_time": 1742,
+      "elapsed_time": 1742,
+      "total_elevation_gain": 0,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": null,
+      "device_name": "Runna",
+      "tags": [],
+      "id": 21393125919,
+      "id_str": "21393125919",
+      "start_date": "2026-12-15T23:36:01Z",
+      "start_date_local": "2026-12-15T15:36:01Z",
+      "timezone": "(GMT-08:00) America/Los_Angeles",
+      "utc_offset": -28800.0,
+      "location_city": null,
+      "location_state": null,
+      "location_country": null,
+      "achievement_count": 0,
+      "kudos_count": 0,
+      "comment_count": 0,
+      "athlete_count": 1,
+      "photo_count": 0,
+      "map": {
+        "id": "a21393125919",
+        "summary_polyline": "",
+        "resource_state": 2
+      },
+      "trainer": true,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": "g24214689",
+      "start_latlng": [],
+      "end_latlng": [],
+      "average_speed": 2.385,
+      "max_speed": 3.0,
+      "average_cadence": 83.9,
+      "has_heartrate": true,
+      "average_heartrate": 132.6,
+      "max_heartrate": 149.0,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": true,
+      "upload_id": 22567196922,
+      "upload_id_str": "22567196922",
+      "external_id": "93637E87-A124-4244-B2AA-87812BB0B3A2.fit",
+      "from_accepted_tag": false,
+      "pr_count": 0,
+      "total_photo_count": 0,
+      "has_kudoed": false,
+      "suffer_score": 8.0
+    },
     {
       "resource_state": 2,
       "athlete": {
@@ -703,80 +765,6 @@
       "total_photo_count": 0,
       "has_kudoed": false,
       "suffer_score": 31.0
-    },
-    {
-      "resource_state": 2,
-      "athlete": {
-        "id": 135716013,
-        "id_str": "135716013",
-        "resource_state": 1
-      },
-      "name": "Afternoon Run",
-      "distance": 5075.0,
-      "moving_time": 1390,
-      "elapsed_time": 1394,
-      "total_elevation_gain": 7.0,
-      "type": "Run",
-      "sport_type": "Run",
-      "workout_type": null,
-      "device_name": "Apple Watch Series 10",
-      "tags": [],
-      "id": 21089637311,
-      "id_str": "21089637311",
-      "start_date": "2026-11-22T23:30:14Z",
-      "start_date_local": "2026-11-22T15:30:14Z",
-      "timezone": "(GMT-08:00) America/Los_Angeles",
-      "utc_offset": -28800.0,
-      "location_city": null,
-      "location_state": null,
-      "location_country": null,
-      "achievement_count": 0,
-      "kudos_count": 5,
-      "comment_count": 0,
-      "athlete_count": 1,
-      "photo_count": 0,
-      "map": {
-        "id": "a21089637311",
-        "summary_polyline": "_jeiE~cbjUG[MQQMSIUAyBFUAe@HQJQXI\\A^F\\LXTRVF`DE^EVOPYH]@_@I_@KUQQYK[AiCFa@FUPQXGZAXBVL\\RTVJ^@nCGXGVQPYF]?]CWO[USSIYAqCH_@FWRKPIZA\\BVL\\PRXLV@nCG^GVOPWH]@_@EWM[UUYI[AiCHa@FUPOXGZ?`@H^JRRPVFR@bCGZAPETQNUJe@A]G[KSOOWK[CkCFSBQDYTKRGZA^F\\NVNN\\L`DGPAPGTQNWF[@]G]MYUQSGSCwCH]FUNOTIZA^F^HRPRZLV@nCG\\ETOPWJ]@[E]M[OOWMYCqCFYDUJMLKRGRAV@TDTLXLLNH\\D`DIRENIRUJ[B[Ca@IUSWWMYE}CHYFYTOZEb@Dd@FRLPRNPDV@rCGNCPGNMNWH]@_@G[MYUQWISAqCH_@FULQZI`@@\\F\\NVRNTFP@vCGVERMPSJ[B[AUKa@OUOKYGgDF]FWTOZEb@Dd@JVJNNJVFjDGZGRQNYF]?]Ia@KSUQWGkDFWFYROVG\\@^F\\NVLLZHX@nCGTELGTUN_@B_@C]O]QSYM]A",
-        "resource_state": 2
-      },
-      "trainer": false,
-      "commute": false,
-      "manual": false,
-      "private": false,
-      "visibility": "everyone",
-      "flagged": false,
-      "gear_id": "g24214689",
-      "start_latlng": [
-        33.12816,
-        -117.161758
-      ],
-      "end_latlng": [
-        33.128616,
-        -117.16139
-      ],
-      "average_speed": 3.651,
-      "max_speed": 5.14,
-      "average_watts": 212.4,
-      "max_watts": 299,
-      "weighted_average_watts": 211,
-      "device_watts": true,
-      "kilojoules": 295.2,
-      "has_heartrate": true,
-      "average_heartrate": 177.1,
-      "max_heartrate": 189.0,
-      "heartrate_opt_out": false,
-      "display_hide_heartrate_option": true,
-      "elev_high": 193.0,
-      "elev_low": 188.6,
-      "upload_id": 22258880483,
-      "upload_id_str": "22258880483",
-      "external_id": "1CB45D9B-5927-4A88-A7F4-0E3A8AB8CF43.fit",
-      "from_accepted_tag": false,
-      "pr_count": 0,
-      "total_photo_count": 0,
-      "has_kudoed": false,
-      "suffer_score": 77.0
     }
   ]
 }
