@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:03:57.918057+00:00",
+  "updated_at": "2026-12-31T04:15:17.431639+00:00",
   "athlete": {
     "id": 135716013,
     "firstname": "Andres",
@@ -27,14 +27,14 @@
       "moving_time": 19842,
       "elapsed_time": 20220,
       "elevation_gain": 45.6,
-      "achievement_count": 36
+      "achievement_count": 38
     },
     "all_run_totals": {
-      "count": 480,
-      "distance": 3126433.999999999,
-      "moving_time": 1074676,
-      "elapsed_time": 1086558,
-      "elevation_gain": 6176.000000000001
+      "count": 481,
+      "distance": 3128369.2999999993,
+      "moving_time": 1075183,
+      "elapsed_time": 1087065,
+      "elevation_gain": 6181.200000000001
     },
     "recent_swim_totals": {
       "count": 0,
@@ -59,11 +59,11 @@
       "elevation_gain": 0
     },
     "ytd_run_totals": {
-      "count": 165,
-      "distance": 1119095,
-      "moving_time": 395277.0,
-      "elapsed_time": 402670.0,
-      "elevation_gain": 2287.0000000000005
+      "count": 166,
+      "distance": 1121030,
+      "moving_time": 395784.0,
+      "elapsed_time": 403177.0,
+      "elevation_gain": 2292.2000000000003
     },
     "ytd_swim_totals": {
       "count": 0,
@@ -74,6 +74,81 @@
     }
   },
   "recent_runs": [
+    {
+      "resource_state": 2,
+      "athlete": {
+        "id": 135716013,
+        "id_str": "135716013",
+        "resource_state": 1
+      },
+      "name": "5km Race",
+      "distance": 1935.3,
+      "moving_time": 507,
+      "elapsed_time": 507,
+      "total_elevation_gain": 5.2,
+      "type": "Run",
+      "sport_type": "Run",
+      "workout_type": null,
+      "device_name": "Runna",
+      "tags": [],
+      "id": 21528282387,
+      "id_str": "21528282387",
+      "start_date": "2026-12-30T23:58:10Z",
+      "start_date_local": "2026-12-30T15:58:10Z",
+      "timezone": "(GMT-08:00) America/Los_Angeles",
+      "utc_offset": -28800.0,
+      "location_city": null,
+      "location_state": null,
+      "location_country": null,
+      "achievement_count": 2,
+      "kudos_count": 0,
+      "comment_count": 0,
+      "athlete_count": 1,
+      "photo_count": 0,
+      "map": {
+        "id": "a21528282387",
+        "summary_polyline": "iqdiEfoejUAc@BWFUFK`Aw@`@o@d@a@v@_At@aBFe@CeBHi@d@iC?i@@i@^oAPc@NOT?l@b@LPJj@?XIz@@jBC`CQxAC~AS~@]x@mAvAc@bAi@j@q@z@QNKBUAUEsAa@QIGIKq@@MNe@LQ^SZY^m@tA_Bx@_BJy@Cs@De@\\}BJc@@OAq@Bi@Le@Pe@Tc@NOL?PJf@d@HVDXGrA@lAEzBQdB",
+        "resource_state": 2
+      },
+      "trainer": false,
+      "commute": false,
+      "manual": false,
+      "private": false,
+      "visibility": "everyone",
+      "flagged": false,
+      "gear_id": "g24214689",
+      "start_latlng": [
+        33.124211,
+        -117.178912
+      ],
+      "end_latlng": [
+        33.121964,
+        -117.1767
+      ],
+      "average_speed": 3.817,
+      "max_speed": 4.68,
+      "average_cadence": 94.7,
+      "average_watts": 236.6,
+      "max_watts": 256,
+      "weighted_average_watts": 231,
+      "device_watts": true,
+      "kilojoules": 119.9,
+      "has_heartrate": true,
+      "average_heartrate": 98.9,
+      "max_heartrate": 99.0,
+      "heartrate_opt_out": false,
+      "display_hide_heartrate_option": true,
+      "elev_high": 199.9,
+      "elev_low": 197.1,
+      "upload_id": 22704511502,
+      "upload_id_str": "22704511502",
+      "external_id": "D8E0F409-3122-4432-8FD9-B3447B70D77B.fit",
+      "from_accepted_tag": false,
+      "pr_count": 2,
+      "total_photo_count": 1,
+      "has_kudoed": false,
+      "suffer_score": 1.0
+    },
     {
       "resource_state": 2,
       "athlete": {
@@ -691,80 +766,6 @@
       "total_photo_count": 0,
       "has_kudoed": false,
       "suffer_score": 9.0
-    },
-    {
-      "resource_state": 2,
-      "athlete": {
-        "id": 135716013,
-        "id_str": "135716013",
-        "resource_state": 1
-      },
-      "name": "Afternoon Run",
-      "distance": 6540.1,
-      "moving_time": 2019,
-      "elapsed_time": 2024,
-      "total_elevation_gain": 22.0,
-      "type": "Run",
-      "sport_type": "Run",
-      "workout_type": null,
-      "device_name": "Apple Watch Series 10",
-      "tags": [],
-      "id": 21242560613,
-      "id_str": "21242560613",
-      "start_date": "2026-12-05T18:52:21Z",
-      "start_date_local": "2026-12-05T13:52:21Z",
-      "timezone": "(GMT-05:00) America/New_York",
-      "utc_offset": -18000.0,
-      "location_city": null,
-      "location_state": null,
-      "location_country": null,
-      "achievement_count": 7,
-      "kudos_count": 3,
-      "comment_count": 0,
-      "athlete_count": 2,
-      "photo_count": 0,
-      "map": {
-        "id": "a21242560613",
-        "summary_polyline": "cpowF|jzbMB}@PmBBwAFkAC]EKKEK@IFETMjC?nBBf@Il@?x@ELDPVNLNOCQB{A\\k@HgADk@?aAEoA]_AQES@]Z_DP_CNyCHs@F\\@`@GjBIl@GhBUlDGb@ILOBg@Ey@AOHWXC@IIIUCSJ{BIWAm@GGoAI_@Dy@TK?MQyANGDCLI~@Ad@EZAdBEl@@lAE`AEf@Ox@ELGFQBk@Ee@Ie@WgA?a@Ew@Ow@FSNKBSCu@Qw@Ea@?]DKFEFETAlAANuAE_AIiAHUISMGKCS@_@NyAFuA?s@BITAHMJu@@g@AqAOoAMaCFsBGYMMWEM?IJ[n@i@j@GBYEYM}@Y]IU?ENI|AELMHW@mAKIBMRIBu@Qm@E[?GBOb@OBcCKm@@[HGCKe@Au@BmD?i@GMi@O[?EDCJChA@xCCZILK@]Ia@WKEcAAwAKmCYu@UOGGGK]YwAO}AG[OOe@KIOEa@IwBOSUKGMIE[Iw@E_@D_@PG@k@E_@AEBOh@WjCGPID_@KKMU_@EYB_ACi@@q@Oc@MGQCEECI?S@e@RoAn@wGB_@COEIUKa@G[Ea@T_@FKHCf@Ip@IbBSxAMhBKZKJO@wBSmB]kA]m@GqBe@jMhCtATjAHh@RZBJDPNDJ@LOnAAh@@x@FJ^PFDLC\\@FEHeBBq@Au@BKF?PVPGTEtBUT@h@^~@XJLHNDRB\\@|ADJd@TFL@v@RtAJjBFPFHPDZ?n@Dh@A`AF",
-        "resource_state": 2
-      },
-      "trainer": false,
-      "commute": false,
-      "manual": false,
-      "private": false,
-      "visibility": "everyone",
-      "flagged": false,
-      "gear_id": "g24214689",
-      "start_latlng": [
-        40.716983,
-        -74.031988
-      ],
-      "end_latlng": [
-        40.732592,
-        -74.030761
-      ],
-      "average_speed": 3.239,
-      "max_speed": 6.88,
-      "average_watts": 193.1,
-      "max_watts": 281,
-      "weighted_average_watts": 193,
-      "device_watts": true,
-      "kilojoules": 389.9,
-      "has_heartrate": true,
-      "average_heartrate": 173.3,
-      "max_heartrate": 196.0,
-      "heartrate_opt_out": false,
-      "display_hide_heartrate_option": true,
-      "elev_high": 6.2,
-      "elev_low": 1.8,
-      "upload_id": 22414369704,
-      "upload_id_str": "22414369704",
-      "external_id": "D8F0F026-8014-4722-BF9B-8854FA281EDB.fit",
-      "from_accepted_tag": false,
-      "pr_count": 3,
-      "total_photo_count": 0,
-      "has_kudoed": false,
-      "suffer_score": 93.0
     }
   ]
 }
